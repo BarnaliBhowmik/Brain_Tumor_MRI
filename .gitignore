@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+uploads/
+
+Models/model.h5
